@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"Poppins",sans-serif;
+}
+body{
+    background: url('img/img3.jpg')no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 80vh;
+}
+
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 100px;
+    background: transparent;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.main{
+    margin-top: 10vh;
+    height: 90vh;
+    width: 100%;
+    position: fixed;
+    overflow: auto;
+
+}
+.main::-webkit-scrollbar{
+    display: block;
+}
+
+.logo{
+    font-size: 32px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.navbar a{
+    position: relative;
+    font-size: 19px;
+    color: #fff;
+    font-weight: 400;
+    text-decoration: none;
+    margin-left: 40px;
+}
+
+.navbar a::before{
+    content:'';
+    position: absolute;
+    top:100%;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    transition: .3s;
+}
+.d1o{
+    padding: 5px;
+    border-bottom: 2px solid white;
+    border-radius: 5px;
+}
+
+.navbar a:hover::before{
+    width: 100%;
+}
+
+.s1{ 
+    padding: 10px;
+    height: 80vh;
+    background:rgba(255, 249, 237, 0.911);  
+    display: flex;
+    margin: 30px;
+    border-radius: 30px;
+    justify-content: space-evenly;
+}
+.split1{
+    width: 100%;
+    margin: 10px;
+}
+.sp11{    
+    padding: 10px;
+    background: rgb(255, 255, 255);
+    height: 37vh;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    border: 1px solid sandybrown;
+    display: flex;
+}
+.sp11 div{
+    width: 40%;
+}
+.sp11 h4{
+    font-weight: 300;
+    margin: 10px;
+    padding: 10px;
+}
+.sp11 img{
+    margin: 20px;
+    width: 15vh;
+    height: 15vh;
+    border-radius: 50%;
+    box-shadow: 5px 5px 5px rgba(1, 1, 1, 0.185);
+}
+.sp11 button{
+    margin: 20px;
+    padding: 10px;
+}
+.sp12{    
+    padding: 0px;
+    background: rgb(255, 255, 255);
+    height: 37vh;
+    border-radius: 20px;    
+    border: 1px solid sandybrown;
+    overflow: hidden;
+}
+.sp12 h5{
+    text-align: center;
+    padding: 10px;
+    background: rgba(255, 217, 0, 0.637);
+    border-bottom: 1px solid sandybrown;
+}
+.sp122{
+    height: 32vh;
+    overflow: auto;
+}
+.sp122::-webkit-scrollbar{
+    display: block;
+}
+.report{
+    border: 1px solid black;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    background: #ffc9c9;
+    margin: 20px;
+    padding: 20px;
+}
+
+
+
+.split2{
+    padding: 10px;
+    background: rgb(255, 255, 255);
+    width: 100%;
+    margin: 10px;
+    border-radius: 20px;
+    border: 1px solid sandybrown;
+}
+
+
+.flx{
+    margin: 20px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.flx h6{
+    font-size: 13px;
+    font-weight: 400;
+}
+.flx span{
+    font-weight: 300;
+    font-size: 12px;
+}
+.flx input{
+    border-radius: 5px;
+    padding: 1px;
+}
+
+.pres{
+    margin: 0 40px;
+    padding: 20px;
+    width: 90%;
+    border: 1px solid rgba(0, 0, 0, 0.308);
+    border-radius: 20px;
+    height: 45vh;
+}
+.pres h5{
+    margin: 20px;
+}
+.pres1 table{
+    width: 100%;
+    text-align: center;
+}
+.pres1 th{
+    height: 40px;
+}
+td , th{
+    margin: 0;
+    border: 1px solid black;
+}
+.pres1 td{
+    height: 10px;
+}
+.sr{
+    width: 10%;
+}
+.sm{
+    width: 10%;
+}
+.addpre{
+    margin: 40px;
+    display: flex;
+}
+.addpre input{
+    margin: 5px;
+    border-radius: 10px;
+    padding: 5px;
+    width: 30vh;
+}
+.addpre button{
+    font-size: 25px;
+    width: 40px;
+    border-radius: 20%;
+}
+.d{
+    margin: 10px;
+}
+.d input{
+    margin: 4px;
+    width: 10px;
+}
+.add{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    justify-content: space-around;
+}
+.add h4{
+    margin: 10px 60px;
+    text-align: center;
+    align-items: center;    
+}
+.add button{
+    padding: 5px 20px;
+}

@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"Poppins",sans-serif;
+}
+body{
+    background: url('img/img3.jpg')no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 80vh;
+}
+
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 100px;
+    background: transparent;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.main{
+    margin-top: 10vh;
+    height: 90vh;
+    width: 100%;
+    position: fixed;
+    overflow: auto;
+
+}
+.d1o{
+    padding: 5px;
+    border-bottom: 2px solid white;
+    border-radius: 5px;
+}
+.main::-webkit-scrollbar{
+    display: block;
+}
+
+.logo{
+    font-size: 32px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.navbar a{
+    position: relative;
+    font-size: 19px;
+    color: #fff;
+    font-weight: 400;
+    text-decoration: none;
+    margin-left: 40px;
+}
+
+.navbar a::before{
+    content:'';
+    position: absolute;
+    top:100%;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    transition: .3s;
+}
+
+.navbar a:hover::before{
+    width: 100%;
+}
+
+.s1{ 
+    padding: 40px;
+    height: 80vh;
+    background:rgba(255, 249, 237, 0.911);  
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    flex-wrap: wrap; 
+    overflow: auto;
+    margin: 30px;
+    border-radius: 30px;
+}
+.s1::-webkit-scrollbar{
+    display: block;
+}
+
+.pats{
+    border-radius: 30px;
+    background: rgb(255, 247, 247);
+    border: 1px solid black;
+    margin: 20px;
+    width: 35vh;
+    height: 35vh;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 3px 10px 10px rgba(1, 1, 1, 0.3);
+    transition: 0.3s ease-in-out;
+}
+
+
+.pats:hover{
+    transform: scale(1.07);
+    box-shadow: 3px 5px 5px rgba(1, 1, 1, 0.4);
+}
+
+.pats img{
+    width: 20vh;
+    height: 20vh;
+    border-radius: 50%;
+    margin: 30px;
+    border: 1px solid black;
+    box-shadow: 3px 2px 20px rgba(0,0,0,0.5);
+}

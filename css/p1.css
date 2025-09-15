@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"Poppins",sans-serif;
+}
+body{
+    background: url('img/img3.jpg')no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 80vh;
+}
+
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 100px;
+    background: transparent;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.main{
+    margin-top: 13vh;
+    height: 90vh;
+    width: 100%;
+    position: fixed;
+    overflow: auto;
+
+}
+.main::-webkit-scrollbar{
+    display: block;
+}
+
+.logo{
+    font-size: 32px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.navbar a{
+    position: relative;
+    font-size: 19px;
+    color: #fff;
+    font-weight: 400;
+    text-decoration: none;
+    margin-left: 40px;
+}
+
+.navbar a::before{
+    content:'';
+    position: absolute;
+    top:100%;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    transition: .3s;
+}
+
+.navbar a:hover::before{
+    width: 100%;
+}
+
+.s1{
+    margin-top: 25vh;
+    max-width: 30%;
+    padding: 40px;
+    color: #ffffff;
+    margin-left: 10vh;
+    height: 20vh;
+}
+
+.s1 h1{
+    font-size: 27px;
+    padding: 10px;
+}
+.s1 p{
+    font-size: 15px;
+    padding: 0 11px ;
+}
+.approv{
+    margin: 10px;
+    padding: 10px;
+    background: #ffefef;
+    color: #000000;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+.alrt{
+    margin: 10px;
+    padding: 10px;
+    background: #ff9797;
+    color: #000000;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+
+
+.s2{
+    margin-top: 10vh;
+    display: flex;
+    margin-left: 15vh;
+    justify-content: space-between;
+    max-width: 40%;
+}
+
+.med1{
+    width: 220px;
+    height: 200px;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 3px 10px 10px rgba(1, 1, 1, 0.3);
+    transition: 0.2s ease-in-out;
+    background: #ffffffc5;
+}
+.med1 p{
+    margin-top: 10px;
+}
+.med1 h2{
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+.med1 hr{
+    background: #000000;
+    margin:20px 0 0 0;
+
+}
+.med1:hover{
+    transform: scale(1.07);
+    box-shadow: 3px 5px 5px rgba(1, 1, 1, 0.4);
+}
+
+.app{
+    background: #fff;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.butt{
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid black;
+    background: rgb(255, 145, 145);
+}
+.butt button{
+    margin: 0;
+    padding: 6px;
+    border: 0px;
+}

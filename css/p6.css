@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"Poppins",sans-serif;
+}
+body{
+    background: url('img/img20.png')no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 80vh;
+}
+
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 100px;
+    background: transparent;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.d1o{
+    padding: 5px;
+    border-bottom: 2px solid white;
+    border-radius: 5px;
+}
+.logo{
+    font-size: 32px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.navbar a{
+    position: relative;
+    font-size: 19px;
+    color: #fff;
+    font-weight: 400;
+    text-decoration: none;
+    margin-left: 40px;
+}
+
+.navbar a::before{
+    content:'';
+    position: absolute;
+    top:100%;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    transition: .3s;
+}
+
+.navbar a:hover::before{
+    width: 100%;
+}
+/*-   --------- ---       -       -*/
+
+.main{
+    background: #ffffff;
+    margin: 10vh;
+    height: 105%;
+    border-radius: 30px;
+    padding: 20px;
+    display: flex;
+    border: 2px solid black;
+}
+.sec1{
+    width: 34%;
+    background: rgba(255, 255, 255, 0.253);
+    margin: 10px;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 3px 19px rgba(0, 0, 0, 0.226);
+}
+
+.sec1 img{
+    width: 400px;
+    height: 400px;
+    margin: 60px 80px;
+    border-radius: 50%;
+    box-shadow: 0 3px 19px rgba(0,0,0,0.5);
+}
+
+.sec1 h5{
+    font-size: 20px;
+    font-weight: 200;
+    margin: 40px 50px;
+}
+.sec1 button{
+    margin: 30px;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(110, 209, 255, 0.233);
+    border: 1px solid rgb(41, 176, 255);
+    transition: .8s;
+}
+.sec1 button:hover{
+    background: rgba(76, 198, 255, 0.534);
+    border: 1px solid rgb(4, 130, 202);
+}
+.sec1 iframe{
+    width: 85%;
+    margin: 30px;
+    border-radius: 20px;
+}
+
+.sec1 label{
+    padding: 10px;
+}

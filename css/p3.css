@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"Poppins",sans-serif;
+}
+body{
+    background: url('img/img2.jpg')no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 80vh;
+}
+
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 100px;
+    background: transparent;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo{
+    font-size: 32px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.navbar a{
+    position: relative;
+    font-size: 19px;
+    color: #fff;
+    font-weight: 400;
+    text-decoration: none;
+    margin-left: 40px;
+}
+
+.navbar a::before{
+    content:'';
+    position: absolute;
+    top:100%;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    transition: .3s;
+}
+
+.navbar a:hover::before{
+    width: 100%;
+}
+/*
+.main{
+    margin-top: 13vh;
+    padding: 0 10vh;
+    height: 90vh;
+    width: 100%;
+    position: fixed;
+    overflow: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.main::-webkit-scrollbar{
+    display: block;
+}*/
+
+/*-   --------- ---       -       -*/
+
+.med1{
+    margin: 20px;
+    width: 27vh;
+    height: 30vh;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 3px 10px 10px rgba(1, 1, 1, 0.3);
+    transition: 0.2s ease-in-out;
+    background: #ffffffe7;
+}
+.med1 h2{
+    padding: 10px;
+    font-size: 18px;
+    overflow: hidden;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+.med1 h4{
+    padding: 10px;
+    font-weight: 300;
+}
+
+
+.med1:hover{
+    transform: scale(1.07);
+    box-shadow: 3px 5px 5px rgba(1, 1, 1, 0.4);
+}
+.med1 input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+}
+.y1{
+    padding: 0;
+    margin: 40px;
+    border-radius: 50%;
+    color: rgb(255, 178, 84);
+    font-size: 100px;
+    width: 10vh;    
+    box-shadow: 3px 5px 5px rgba(1, 1, 1, 0.4);
+}
+
+.mainbody{
+    width: 90%;
+    display: flex;
+    margin: 10vh;
+    height: 105%;
+}
+.main1{
+    background: rgba(243, 243, 243, 0.418);
+    width: 100%;
+    margin: 10px;
+    border-radius: 20px;
+    padding: 15px;
+    display: flex;
+    overflow: auto;
+    flex-wrap: wrap;
+}
+.main1::-webkit-scrollbar{
+    display: block;
+}
+
+.info{
+    background: #fff;
+    width: 40vh;
+    margin: 10px;
+    padding: 30px;
+    border-radius: 20px;
+}
+.info h3{
+    margin-top: 40px;
+    text-align: center;
+}
+
+.info h5{
+    margin-top: 40px;
+}
+
+.info input{
+    width: 100%;
+    margin: 20px 0;
+    padding: 10px;
+    border-radius: 10px;
+}

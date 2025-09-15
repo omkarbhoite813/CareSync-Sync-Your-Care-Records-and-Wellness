@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/c4.css?v=<?php echo time(); ?>">
+</head>
+<body>
+    <div class="wrapper "> <!-- default change -->
+        <div class="form-box login">
+            <form  enctype="multipart/form-data">
+                <h1>Admin Login</h1>
+                <div class="input-box">
+                        <input type="text" name="uname" id="uname" placeholder="User Name" equired>
+                        <ion-icon name="person"></ion-icon> 
+                    </div>
+                    <div class="input-box">
+                        <input type="text" name="pass" id="pass" placeholder="password" equired>
+                        <ion-icon name="person"></ion-icon> 
+                    </div>
+                <div class="button1">
+                <button onclick="f1()" class="btn">LOGIN</button> 
+                </div>
+            </form>
+        </div>
+
+        <script>
+        function f1(){
+            var id = document.getElementById("uname").value;
+            var pass = document.getElementById("pass").value;
+            if(id=="admin" && pass=="admin")
+            {
+                alert("success");
+                location.href("")
+            }
+            else{
+                alert("not")
+            }
+        }
+        </script>
+        
+    </body>
+
+</html>
